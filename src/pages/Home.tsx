@@ -115,7 +115,7 @@ export function Home({
               <span>{bundle.vaultName}</span>
               <strong>
                 {network
-                  ? formatAmount(network.totalSharesRaw, bundle.shareDecimals) + " " + t("app.shares_unit")
+                  ? formatAmount(network.totalSharesRaw, bundle.shareDecimals)
                   : t(error ? "common.unavailable" : "common.loading")}
               </strong>
               <small>{t("home.total_shares")}</small>
@@ -139,7 +139,7 @@ export function Home({
                       <b>{token.symbol}</b>
                       <span>
                         {amount
-                          ? formatAmount(amount, token.decimals) + " " + token.symbol
+                          ? formatAmount(amount, token.decimals)
                           : t(error ? "common.unavailable" : "common.loading")}
                       </span>
                     </div>

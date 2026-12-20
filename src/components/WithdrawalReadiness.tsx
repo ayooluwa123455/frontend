@@ -80,7 +80,7 @@ export function WithdrawalReadiness({
           {result.holdingsRaw !== undefined && (
             <p>
               {t("readiness.holding")}:{" "}
-              {formatAmount(result.holdingsRaw, bundle.shareDecimals)} {t("app.shares_unit")}
+              {formatAmount(result.holdingsRaw, bundle.shareDecimals)}
             </p>
           )}
           {result.testedSharesRaw && (
@@ -89,7 +89,7 @@ export function WithdrawalReadiness({
                 <div>
                   <dt>{t("readiness.tested")}</dt>
                   <dd>
-                    {formatAmount(result.testedSharesRaw, bundle.shareDecimals)} {t("app.shares_unit")}
+                    {formatAmount(result.testedSharesRaw, bundle.shareDecimals)}
                   </dd>
                 </div>
                 <div>
